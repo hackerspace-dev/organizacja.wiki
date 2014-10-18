@@ -6,5 +6,5 @@ Tu będą główne informacje organizacyjne:
 - plan nauki
 - plan prac
 
-
+[test](test)
 
