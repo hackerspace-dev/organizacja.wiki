@@ -2,9 +2,13 @@ hackerspace-dev
 
 Tu będą główne informacje organizacyjne:
 
-- plan regularnych spotkań
-- plan nauki
-- plan prac
+#plan regularnych spotkań
+sobota, g.9:00. Siedziba warszawskiego Hackerspace.
+
+#plan nauki
+
+#plan prac
+
 
 [test](test)
 
