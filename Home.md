@@ -11,9 +11,12 @@ Tu będą główne informacje organizacyjne:
 * Velocity
 * jQuery
 * Spring
-* MySQL, WAMP
-* Hibernate
+* MySQL, WAMP, PostgreSQL
+* Hibernate 4
 * przykład: AJAX-CRUD
+* HTML5 / CSS3
+* WebSocket
+* przykład: prosta gra na canvas
 * Spring-Security
 * przykład: aplikacja wiki 
 * przykład: aplikacja web: moduł admin
@@ -21,8 +24,5 @@ Tu będą główne informacje organizacyjne:
 * REST
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa kożystająca z web-serwisu
-
-
-
 
 [test](test)
