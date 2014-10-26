@@ -23,7 +23,7 @@ Tu będą główne informacje organizacyjne:
 * SOAP
 * REST
 * przykład: web-service: moduł admin
-* przykład: aplikacja desktopowa kożystająca z web-serwisu
+* przykład: aplikacja desktopowa korzystająca z web-serwisu
 
 [test](test)
 
