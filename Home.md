@@ -5,6 +5,10 @@ Tu będą główne informacje organizacyjne:
 ##plan regularnych spotkań
 * sobota, g.9:00. Siedziba warszawskiego Hackerspace.
 
+##zasady:
+* samokształcenie i przekazywanie zdobytej wiedzy
+* nie commit'ujemy do nie swoich branch'y bez zgody właściciela
+
 ##plan nauki i prac
 * git, github
 * maven
@@ -24,6 +28,8 @@ Tu będą główne informacje organizacyjne:
 * REST
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
+* nowe EJB
+* JSF + PrimeFaces
 
 [test](test)
 
