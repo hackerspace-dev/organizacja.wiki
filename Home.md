@@ -2,18 +2,19 @@
 
 Informacje organizacyjne
 
-##plan regularnych spotkań
+## Plan regularnych spotkań
 * sobota, g.9:00. Siedziba warszawskiego Hackerspace.
 
 ##zasady:
 * samokształcenie i przekazywanie zdobytej wiedzy
 * nie commit'ujemy do nie swoich branch'y bez zgody właściciela
 
-##plan nauki i prac
+## Zadania wykonane
 1. git, github
 * maven
 * [EJB 3.1](EJB 3.1)
 
+## Plan nauki i prac
 * JSF + PrimeFaces
 * Velocity
 * jQuery
