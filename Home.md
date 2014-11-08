@@ -13,10 +13,10 @@ Informacje organizacyjne
 * git, github
 * maven
 * [EJB 3.1](EJB 3.1)
+* JSF + PrimeFaces
 * Velocity
 * jQuery
-* Spring
-* MySQL, WAMP, PostgreSQL
+* MySQL, WAMP, [PostgreSQL](PostgreSQL)
 * Hibernate 4
 * przykład: AJAX-CRUD
 * HTML5 / CSS3
@@ -29,7 +29,6 @@ Informacje organizacyjne
 * REST
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
-* JSF + PrimeFaces
 
 [test](test)
 
