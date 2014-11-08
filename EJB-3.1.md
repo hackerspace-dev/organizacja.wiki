@@ -1,3 +1,22 @@
+##EJB 3.1
+
+Na zajęciach został przedstawiony wykład z technologii tupu EJB, oraz EJB 3.1
+
+# Różne framework'i na idei EJB
+EJB 2
+Spring
+JBoss Seam
+Sun EJB 3.1
+OpenEJB - kompatybilne z EJB 3.1
+JBoss WildFly EJB  - kompatybilne z EJB 3.1
+
+# Źródła
+
+[Wykład o Sun EJB 3.1 - part1](https://www.youtube.com/watch?v=76LkhwOa2Rw)
+[Wykład o Sun EJB 3.1 - part2](https://www.youtube.com/watch?v=NM61Xt7SGmk)
+[Wykład o Sun EJB 3.1 - part3](https://www.youtube.com/watch?v=BROh-I3xgbc)
+[Wykład o Sun EJB 3.1 - part4](https://www.youtube.com/watch?v=CT183T9Z1WA)
+[Wykład o Sun EJB 3.1 - part5](https://www.youtube.com/watch?v=vlorrGNB2go)
 
 
 [home](home)
