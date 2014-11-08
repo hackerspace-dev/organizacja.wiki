@@ -1,6 +1,6 @@
-hackerspace-dev
+#Hackerspace-Dev
 
-Tu będą główne informacje organizacyjne:
+Informacje organizacyjne
 
 ##plan regularnych spotkań
 * sobota, g.9:00. Siedziba warszawskiego Hackerspace.
@@ -12,6 +12,7 @@ Tu będą główne informacje organizacyjne:
 ##plan nauki i prac
 * git, github
 * maven
+* [EJB 3.1](EJB 3.1)
 * Velocity
 * jQuery
 * Spring
@@ -28,7 +29,6 @@ Tu będą główne informacje organizacyjne:
 * REST
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
-* nowe EJB
 * JSF + PrimeFaces
 
 [test](test)
