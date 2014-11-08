@@ -13,8 +13,7 @@ Na zajęciach został przedstawiony wykład z technologii tupu EJB, oraz EJB 3.1
 # Wyniki analiz z zajęć
 
 * lepiej niż JPA użyć bean'a dostarczającego sesję Hibernate'a
-* konkurs na serwer aplikacyjny wygrał: [TomEE](http://tomee.apache.org/)
-
+* konkurs na serwer aplikacyjny wygrał: [TomEE](http://tomee.apache.org/), 
 najlepsza wersja tego serwera to apache-tomee-1.7.1-jaxrs (w dniu 2014-11-08)
 
 # Źródła
