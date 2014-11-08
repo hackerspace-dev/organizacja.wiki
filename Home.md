@@ -11,8 +11,9 @@ Informacje organizacyjne
 
 ##plan nauki i prac
 1. git, github
-1. maven
-1. [EJB 3.1](EJB 3.1)
+* maven
+* [EJB 3.1](EJB 3.1)
+
 * JSF + PrimeFaces
 * Velocity
 * jQuery
