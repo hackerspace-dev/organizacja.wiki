@@ -16,7 +16,8 @@ Informacje organizacyjne
 * JSF + PrimeFaces
 * Velocity
 * jQuery
-* MySQL, WAMP, [PostgreSQL](PostgreSQL)
+* MySQL
+* [PostgreSQL](PostgreSQL)
 * Hibernate 4
 * przykład: AJAX-CRUD
 * HTML5 / CSS3
