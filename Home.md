@@ -23,10 +23,10 @@ Informacje organizacyjne
 * HTML5 / CSS3
 * WebSocket
 * przykład: prosta gra na canvas
-* Spring-Security
+* EJB Security
 * przykład: aplikacja wiki 
 * przykład: aplikacja web: moduł admin
-* SOAP
+* SOAP (JAX-WS)
 * REST
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
