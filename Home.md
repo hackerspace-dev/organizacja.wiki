@@ -10,9 +10,9 @@ Informacje organizacyjne
 * nie commit'ujemy do nie swoich branch'y bez zgody właściciela
 
 ##plan nauki i prac
-* git, github
-* maven
-* [EJB 3.1](EJB 3.1)
+1. git, github
+1. maven
+1. [EJB 3.1](EJB 3.1)
 * JSF + PrimeFaces
 * Velocity
 * jQuery
