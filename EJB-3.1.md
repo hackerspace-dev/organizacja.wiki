@@ -10,6 +10,12 @@ Na zajęciach został przedstawiony wykład z technologii tupu EJB, oraz EJB 3.1
 * OpenEJB - kompatybilne z EJB 3.1
 * JBoss WildFly EJB  - kompatybilne z EJB 3.1
 
+# Wyniki analiz z zajęć
+
+* lepiej niż JPA użyć bean'a dostarczającego sesję Hibernate'a
+* konkurs na serwer aplikacyjny wygrał: [TomEE](http://tomee.apache.org/)
+** najlepsza wersja tego serwera to apache-tomee-1.7.1-jaxrs (w dniu 2014-11-08)
+
 # Źródła
 
 * [Wykład o Sun EJB 3.1 - part1](https://www.youtube.com/watch?v=76LkhwOa2Rw)
