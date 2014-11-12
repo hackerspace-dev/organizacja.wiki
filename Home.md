@@ -20,7 +20,7 @@ Informacje organizacyjne
 * jQuery
 * MySQL
 * [PostgreSQL](PostgreSQL)
-* Hibernate 4
+* Hibernate 4 ([TomEE+JPA](http://stackoverflow.com/questions/10852035/how-to-use-tomee-with-hibernate))
 * przykład: AJAX-CRUD
 * HTML5 / CSS3
 * WebSocket
