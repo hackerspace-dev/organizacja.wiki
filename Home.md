@@ -13,6 +13,7 @@ Informacje organizacyjne
 1. [git, github](git, github)
 * maven
 * [EJB 3.1](EJB 3.1)
+* [JPA](JPA)
 
 ## Plan nauki i prac
 * JSF + PrimeFaces
