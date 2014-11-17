@@ -24,5 +24,8 @@ najlepsza wersja tego serwera to apache-tomee-1.7.1-jaxrs (w dniu 2014-11-08)
 * [Wykład o Sun EJB 3.1 - part4](https://www.youtube.com/watch?v=CT183T9Z1WA)
 * [Wykład o Sun EJB 3.1 - part5](https://www.youtube.com/watch?v=vlorrGNB2go)
 
+# Literatura
+Head First EJB, Kathy Sierra & Bert Bates, helion 2005
+Technologie tworzenia aplikacji Web Profile - JSF, JPA, EJB, Barbara Gocłowska, umcs 2012
 
 [home](home)
