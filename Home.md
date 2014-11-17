@@ -16,7 +16,7 @@ Informacje organizacyjne
 * [JPA](JPA)
 
 ## Plan nauki i prac
-* [JSF + PrimeFaces]JSF + PrimeFaces
+* [JSF + PrimeFaces](JSF + PrimeFaces)
 * Velocity
 * jQuery
 * MySQL
