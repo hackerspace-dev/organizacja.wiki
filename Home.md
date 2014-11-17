@@ -10,7 +10,7 @@ Informacje organizacyjne
 * nie commit'ujemy do nie swoich branch'y bez zgody właściciela
 
 ## Zadania wykonane
-1. git, github
+1. [git](git, github)
 * maven
 * [EJB 3.1](EJB 3.1)
 
