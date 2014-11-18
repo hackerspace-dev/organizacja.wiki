@@ -8,6 +8,7 @@ Informacje organizacyjne
 ##zasady:
 * samokształcenie i przekazywanie zdobytej wiedzy
 * nie commit'ujemy do nie swoich branch'y bez zgody właściciela
+* [uwagi techniczne do zajęć](uwagi)
 
 ## Zadania wykonane
 1. [git, github](git, github)
