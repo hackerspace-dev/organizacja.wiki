@@ -4,3 +4,4 @@
 * nHibernate (była o tym mowa w hackerspace) to Hibernate dla platformy .NET (MicroSoft) - wg opisu z książki Barbary Gocłowskiej
 * 25.11.2014 konferencja IT głównie o chmurach na Stadionie Narodowym w Warszawie
 
+[home](home)
