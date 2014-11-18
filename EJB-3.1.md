@@ -27,5 +27,6 @@ najlepsza wersja tego serwera to apache-tomee-1.7.1-jaxrs (w dniu 2014-11-08)
 # Literatura
 * Head First EJB, Kathy Sierra & Bert Bates, helion 2005
 * Technologie tworzenia aplikacji Web Profile - JSF, JPA, EJB, Barbara Gocłowska, umcs 2012
+* Enterprise JavaBeans 3.0 Bill Burke & Richard Monson-Haefel
 
 [home](home)
