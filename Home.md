@@ -19,7 +19,7 @@ Informacje organizacyjne
 ## Plan nauki i prac
 * [JSF + PrimeFaces](JSF + PrimeFaces)
 * Velocity
-* jQuery
+* [jQuery](jQuery)
 * MySQL
 * [PostgreSQL](PostgreSQL)
 * Hibernate 4 ([TomEE+JPA](http://stackoverflow.com/questions/10852035/how-to-use-tomee-with-hibernate))
