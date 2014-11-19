@@ -8,5 +8,6 @@
 
 ## Literatura
 * Hibernate. Od nowicjusza do profesjonalisty, Dave Minter, Jeff Linwood, powernet apress 2007
+* Hibernate w akcji, Christian Bauer, Gavin King, helion 2007
 
 [home](home) 
