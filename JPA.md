@@ -7,6 +7,7 @@
 # Hibernate
 
 ## Literatura
+* [https://docs.jboss.org/hibernate/orm/4.1/quickstart/en-US/html_single/]
 * Hibernate. Od nowicjusza do profesjonalisty, Dave Minter, Jeff Linwood, powernet apress 2007
 * Hibernate w akcji, Christian Bauer, Gavin King, helion 2007
 
