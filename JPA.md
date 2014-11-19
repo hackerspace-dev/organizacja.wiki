@@ -2,6 +2,7 @@
 
 
 ## Literatura
+* http://openjpa.apache.org/builds/2.0.0/apache-openjpa-2.0.0/docs/manual/main.html
 * Wprowadzenie do obiektowo-relacyjnych baz danych w technologii JPA, Barbara Gocłowska, Zdzisław Łojewski, umcs 2011
 
 # Hibernate
