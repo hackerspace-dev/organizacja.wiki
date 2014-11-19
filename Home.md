@@ -34,6 +34,7 @@ Informacje organizacyjne
 * REST
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
+* i co dalej?
 
 [test](test)
 
