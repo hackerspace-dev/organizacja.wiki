@@ -2,6 +2,7 @@
 
 
 ## Literatura
+* [git-scm.com/book/pl/Pierwsze-kroki-Podstawy-Git](http://git-scm.com/book/pl/v1/Pierwsze-kroki-Podstawy-Git)
 * [git-scm.com/documentation](http://git-scm.com/documentation)
 * [try.github.com](https://try.github.com)
 * Git. Rozproszony system kontroli wersji, Włodzimierz Gajda, helion 2013, brak w BN!
