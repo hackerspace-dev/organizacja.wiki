@@ -2,8 +2,8 @@
 * ściągnięcie pakietu: `postgresql-9.3.5-3-windows.exe` (wersja 32-bit lub 64-bit)
 * uruchomienie wg str 76-78 [1]:
 * hasło, hasło (powtórnie)
-* port: 5432 > next
-* administrowanie bazą: pgAdmin III
+* port: `5432` > next
+* administrowanie bazą: `pgAdmin III`
 
 
 ## Literatura
