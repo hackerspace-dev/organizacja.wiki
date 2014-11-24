@@ -8,4 +8,7 @@
 * 21-22.11.2014 Druk 3d i skanowanie 3d (3d Show) - Politechnika Warszawska, gmach główny od godz. 9.00
 * it-ebooks.com <- książki
 * 22.11.2014 zajęcia odbyły się, Adam mogłeś trochę poczekać
+
+
+
 [home](home)
