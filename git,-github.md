@@ -8,26 +8,26 @@
 * `git config --global color.ui auto`
 
 ##NOWE REPOZYTORIUM
-* git init (zainicjuj gita w aktualnym folderze)
-* git add. (dodaj wszystkie pliki rekursywne do repozytorium)
-* git commit -m "initial commit" (wykonaj pierwszy commit)
+* `git init` (zainicjuj gita w aktualnym folderze)
+*` git add.` (dodaj wszystkie pliki rekursywne do repozytorium)
+* `git commit -m "initial commit"` (wykonaj pierwszy commit)
 
 ###POCZĄTEK PRACY Z ISTNIEJĄCYM REPOZYTORIUM
-* git clone https://server/repozytorium.git (sklonuj repozytorium przez HTTPS)
-* git clone git@server.repozytorium.git (sklonuj repozytorium przez HSS)
+* `git clone https://server/repozytorium.git` (sklonuj repozytorium przez HTTPS)
+* `git clone git@server.repozytorium.git` (sklonuj repozytorium przez HSS)
 
 ##PRACA Z BRANCHAMI
-* git branch (lista lokalnych branchy)
-* git branch -a (lista wszystkich branchy)
-* git checkout nazwa_brancha (przełącz się na innego brancha)
-* git branch nazwa_brancha (stwórz nowy branch)
-* git checkout -b nowy_branch (stwórz nowy branch i przełącz się na niego)
-* git branch nowy_branch stary_branch (stwórz nowy branch na podstawie starego)
-* git branch -m stara_nazwa nowa_nazwa (zmień nazwę brancha)
-* git branch -d nazwa_brancha (usuń lokalny branch)
-* git push (wyślij commity do zdalnego repozytorium)
-* git push origin --delete zdalny_branch (usuń zdalny branch)
-* git merge nazwa_brancha (wprowadź zmiany z innego brancha w aktualnym branchu)
+* `git branch` (lista lokalnych branchy)
+* `git branch -a` (lista wszystkich branchy)
+* `git checkout nazwa_brancha` (przełącz się na innego brancha)
+* `git branch nazwa_brancha` (stwórz nowy branch)
+* `git checkout -b nowy_branch` (stwórz nowy branch i przełącz się na niego)
+* `git branch nowy_branch stary_branch` (stwórz nowy branch na podstawie starego)
+* `git branch -m stara_nazwa nowa_nazwa` (zmień nazwę brancha)
+* `git branch -d nazwa_brancha` (usuń lokalny branch)
+* `git push` (wyślij commity do zdalnego repozytorium)
+* `git push origin --delete zdalny_branch` (usuń zdalny branch)
+* `git merge nazwa_brancha` (wprowadź zmiany z innego brancha w aktualnym branchu)
 
 ##AKTUALIZACJA LOKLANEG REPOZYTORIUM
 * git fetch (ściągnij zmiany ze zdalnego repozytorium)
