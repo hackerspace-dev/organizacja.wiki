@@ -1,5 +1,5 @@
 ## PostgreSQL
-* ściągnięcie pakietu: postgresql-9.3.5-3-windows.exe (wersja 32-bit lub 64-bit)
+* ściągnięcie pakietu: `postgresql-9.3.5-3-windows.exe` (wersja 32-bit lub 64-bit)
 * uruchomienie
 
 
