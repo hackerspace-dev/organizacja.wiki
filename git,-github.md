@@ -1,5 +1,5 @@
 # Git, Github
-##GIT CHEAT SHEET
+#GIT CHEAT SHEET
 
 ###ZANIM ZACZNIESZ
 *git config --global user.name "Jan Kowalski"
