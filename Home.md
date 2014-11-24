@@ -39,5 +39,7 @@ Informacje organizacyjne
 
 [test](test)
 
+![test grafiki](http://www.animos.pl/portal/0003.jpg)
+
 abc
 
