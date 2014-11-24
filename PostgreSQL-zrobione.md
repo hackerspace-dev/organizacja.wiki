@@ -1,11 +1,13 @@
 ## PostgreSQL
 * ściągnięcie pakietu: `postgresql-9.3.5-3-windows.exe` (wersja 32-bit lub 64-bit)
-* uruchomienie
+* uruchomienie wg str 76-78 [1]:
+* hasło, hasło (powtórnie)
+* port: 5432 > next
 
 
 ## Literatura
-* PostgreSQL, Zdzisław Dybikowski, wydanie II, helion 2012
-* PostgreSQL receptury dla administratora, Simon Riggs, Hannu Krosing, helion 2011
+* [1] PostgreSQL, Zdzisław Dybikowski, wydanie II, helion 2012
+* [2] PostgreSQL receptury dla administratora, Simon Riggs, Hannu Krosing, helion 2011
 
 
 [home](home)
