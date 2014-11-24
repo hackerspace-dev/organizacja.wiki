@@ -3,6 +3,7 @@
 * uruchomienie wg str 76-78 [1]:
 * hasło, hasło (powtórnie)
 * port: 5432 > next
+* administrowanie bazą: pgAdmin III
 
 
 ## Literatura
