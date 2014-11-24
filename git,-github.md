@@ -1,7 +1,7 @@
 # Git, Github
 ##GIT CHEAT SHEET
 
-ZANIM ZACZNIESZ
+###ZANIM ZACZNIESZ
 *git config --global user.name "Jan Kowalski"
 *git config --global user.email "twoj@mail.pl"
 *git config --global color.ui auto
