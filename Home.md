@@ -15,6 +15,7 @@ Informacje organizacyjne
 * maven
 * [EJB 3.1](EJB 3.1)
 * [JPA + Hibarnate 4 + TomEE](JPA)
+* [PostgreSQL](PostgreSQL zrobione)
 
 ## Plan nauki i prac
 * [JSF + PrimeFaces](JSF + PrimeFaces)
