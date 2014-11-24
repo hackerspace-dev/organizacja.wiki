@@ -1,10 +1,11 @@
 # Git, Github
 #GIT CHEAT SHEET
 
+
 ##ZANIM ZACZNIESZ
-* `git config --global user.name` "Jan Kowalski"
-* git config --global user.email "twoj@mail.pl"
-* git config --global color.ui auto
+* `git config --global user.name "Jan Kowalski"`
+* `git config --global user.email "twoj@mail.pl"`
+* `git config --global color.ui auto`
 
 ##NOWE REPOZYTORIUM
 * git init (zainicjuj gita w aktualnym folderze)
