@@ -37,7 +37,7 @@ Informacje organizacyjne
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
 * i co dalej?
 
-[test](test)
+[test](test) <- na tej stronie testujemy wiki, tam wklejamy wieżę Babel :)
 
 
 
