@@ -15,6 +15,8 @@
 
 ## papierowe
 * [1] jQuery. Rusz głową! Ryan Benedetti, Ronan Cranley, helion 2012 [spis treści](http://pdf.helion.pl/jquerg/jquerg.pdf)
-
+* [2] jQuery. Leksykon kieszonkowy, David Flanagan, helion 2011
+* [3] jQuery. Kod doskonały, Paweł Mikołajewski, helion 2012
+* [4] jQuery. Ćwiczenia praktyczne, Marcin Lis, Helion 2013
 
 [home](home)
