@@ -14,7 +14,7 @@
 * [jQuery tutorial #9b](https://www.youtube.com/watch?v=Y6KrUwmlrNE): AJAX 4
 
 ## papierowe
-* jQuery. Rusz głową! Ryan Benedetti, Ronan Cranley, helion 2012 [spis treści](http://pdf.helion.pl/jquerg/jquerg.pdf)
+* [1]jQuery. Rusz głową! Ryan Benedetti, Ronan Cranley, helion 2012 [spis treści](http://pdf.helion.pl/jquerg/jquerg.pdf)
 
 
 [home](home)
