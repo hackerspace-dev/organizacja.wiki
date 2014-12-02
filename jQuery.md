@@ -18,5 +18,6 @@
 * [2] jQuery. Leksykon kieszonkowy, David Flanagan, helion 2011
 * [3] jQuery. Kod doskonały, Paweł Mikołajewski, helion 2012
 * [4] jQuery. Ćwiczenia praktyczne, Marcin Lis, Helion 2013
+* [5] jQuery. Od nowicjusza do wojownika ninja, Earle Castledine, Craig Sharkie, helion 2012
 
 [home](home)
