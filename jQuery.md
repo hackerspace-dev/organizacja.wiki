@@ -30,7 +30,7 @@
 * jQuery (query = ang. pytanie) umieszczane jest w pliku html w zakresie <head> pomiędzy tagami `<script> i </script>` i jako funkcja składa się z selektora, wybieraka, selekcjonera (może być opcjonalne) i kwerendy czyli pytania.
 * Z przegladarki Chrome otwierajac szkielt `<html> <head> <body>` z jquery_src, prawym przyciskiem myszy wybieramy "zbadaj element" => dostajemy konsolę (Console), z której używając jQuery możemy zmieniać ten dokument html. Wychodzimy z czystego dokumentu.
 * (Console-Chrome)> `$('body').html ('<table><tr><td>abc</td></tr></table>')` => otrzymujemy element tabeli, opakowany dodatkowo w środku tagu <table> w tag <tbody>...</tbody> a na ekranie przeglądarki jest tekst "abc".
-* (Console-Chrome)> `$('td')` zwraca na konsoli element <td>abc</td>, czyli table data (=td) z jedynego wierza tej tabeli, table row (=tr)
+* (Console-Chrome)> `$('td')` zwraca na konsoli element `<td>abc</td>`, czyli table data (=td) z jedynego wierza tej tabeli, table row (=tr)
 * (Console-Chrome)> `$('tr').append('')` powoduje zwrócenie całego wiersza na konsolę, nic nie dodaje
 * (Console-Chrome)> `$('tr').append('<td>123</td>')` dodaję kolejny element tabeli w wierszu, na ekranie przeglądarki pojawia się abc 123
 * (Console-Chrome)> `$('td').append(' X')` powoduje dodanie do każdego elementu spacji i dużej litery X, a na ekranie przeglądarki widać abc X 123 X, co potocznie nazywa się wg [1] konkatenacją (= łac. concatenatio) - łączenie ze sobą różnych tekstów. Obiekt ten jest na przeglądarce Chrome kolekcją, czyli "abc" " X"  i "123" " X", a łączy się dopiero po zapisaniu do pliku html.
