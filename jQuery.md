@@ -29,6 +29,6 @@
 * $ to wrapper (= ang. pakowacz) wg [1], skrót wg [2], alias wg [4] i [5] funkcji globalnej, głównej jQuery. Czyli jQuery() => $().
 * jQuery (query = ang. pytanie) umieszczane jest w pliku html w zakresie <head> pomiędzy tagami <script> i </script> i jako funkcja składa się z selektora, wybieraka, selekcjonera (może być opcjonalne) i kwerendy czyli pytania.
 * Z przegladarki Chrome otwierajac szkielt <html> <head> <body> z jquery_src, prawym przyciskiem myszy wybieramy "zbadaj element" => dostajemy konsolę (Console), z której używając jQuery możemy zmieniać ten dokument html. Wychodzimy z czystego dokumentu.
-* (Console-Chrome)> $('body').html ('<table><tr><td>abc</td></tr></table>') => otrzymujemy element tabeli, opakowany dodatkowo w środku tagu <table> w tag <tbody>...</tbody>
+* (Console-Chrome)> `$('body').html ('<table><tr><td>abc</td></tr></table>')` => otrzymujemy element tabeli, opakowany dodatkowo w środku tagu <table> w tag <tbody>...</tbody>
 
 [home](home)
