@@ -36,6 +36,24 @@
 * (Console-Chrome)> `$('tr').append('')` powoduje zwrócenie całego wiersza na konsolę, nic nie dodaje
 * (Console-Chrome)> `$('tr').append('<td>123</td>')` dodaję kolejny element tabeli w wierszu, na ekranie przeglądarki pojawia się abc 123
 * (Console-Chrome)> `$('td').append(' X')` powoduje dodanie do każdego elementu spacji i dużej litery X, a na ekranie przeglądarki widać abc X 123 X, co potocznie nazywa się wg [1] konkatenacją (= łac. concatenatio) - łączenie ze sobą różnych tekstów. Obiekt ten jest na przeglądarce Chrome kolekcją, czyli "abc" " X"  i "123" " X", a łączy się dopiero po zapisaniu do pliku html.
-* cdn ...
+* (Console-Chrome)> $('td').css({backgroundColor: "#f88"}) zmienia kolor pod danymi tabeli na czerwony. W html dodawany jest atrybut w tagach danych tabeli: style="background-color: rgb(255, 136, 136);"
+* na konsoli chrome wciskając strzałkę do góry przechodzimy do komendy wcześniej napisanej, i kolejnych wstecz. Strzałką do dołu nawigujem w drugą stronę. To zaoszczędza czas potrzebny na wpisywanie całej linii od nowa
+* (Console-Chrome)> $('table').css({backgroundColor: "#f88"}) pojawia się taki sam atrybut jak w td teraz w table, cała tabela jest wyświetlana w kolorze czerwonym
+* (Console-Chrome)> $('td').css({backgroundColor: "#8f8"}) zmieniamy kolor wyświetlania podkładu danych tabeli na zielony, zgodnie z rgb (red, green, blue), analogicznie może być to zrobione dla całej tabeli, zmieniają się wtedy tylko dane koloru w odpowiednim atrybucie
+* (Console-Chrome)> $('td').css({backgroundColor:"#88f"}).fadeOut(300).delay(1000).fadeIn(300).css({backgroundColor: "#8f8"}) animowne zmiany przy użyciu delay - poczekaj o 1 sekundę, fadeout - wygaszaj przez 0,3s i fadein - wyświetlaj przez 0,3s
+* (Console-Chrome)> $("td:first").css({backgroundColor: "#f88"}) zmień pierwszy element, podobnie ostatni: $("td:last").css({backgroundColor: "#f88"})
+* sideDown(), slideUp(), SlideToggle() odsłaniają i zasłaniaja elementy
+* show(), hide(), toggle() pokazują i ukrywają elementy
+* (Console-Chrome)> $('table').html() zwraca całe tbody tabeli
+* DOM (=ang. Ducument Object Model) to obiektowy model dokumentu. Wyróżnia się w nim rodzica (=ang. parrent) i potomka (=ang. child). Potomki jednego rodzica tworzą rodzeństwo (=ang. siblings). W prostym dokumencie html, rodzic to HTML, potomeki to HEAD i BODY, które są też 
+rodzeństwem.
+* (Console-Chrome)> alert('abc') pokazuje się osobne okienko z informacją abc
+* (Console-Chrome)>
+  `$('body').html ('<table><tr><td>A</td><td>B</td><td>C</td><td>D</td></tr></table>')`
+  `$('tbody').append('<tr><td>E</td><td>F</td><td>G</td><td>H</td></tr>')`
+  `$('tbody').append('<tr><td>I</td><td>J</td><td>K</td><td>L</td></tr>')` tworzymy tabelę 4 x 
+3 wiersze
+* $('td') zwraca wszystkie elementy, liczone kolejno od zera, $('td').eq(4) zwraca E czwarty element, $('td').eq(4).next() zwraca F piaty, a $('td').eq(5).prev(0) E czwarty, next i prev działają tylko na elementy w danym wierszu, nie przenoszą się miedzy wierszami
+* ZDARZENIA cdn
 
 [home](home)
