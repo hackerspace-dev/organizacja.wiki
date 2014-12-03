@@ -19,6 +19,8 @@
 * [3] jQuery. Kod doskonały, Paweł Mikołajewski, helion 2012
 * [4] jQuery. Ćwiczenia praktyczne, Marcin Lis, Helion 2013
 * [5] jQuery. Od nowicjusza do wojownika ninja, Earle Castledine, Craig Sharkie, helion 2012
+* [6] jQuery. Tablice informatyczne, Włodzimierz Gajda, helion 2012
+* [7] AJAX. Tablice informatyczne, Marcin Lis, helion 2008
 
 ## Notatki z zajęć 29.11.2014 (RM animos3d)
 * jQuery to biblioteka języka JavaScript (JS) wyspecjalizowana w zmienianiu w locie dokumentów strony www, obsłudze AJAX i DOM.
@@ -34,6 +36,6 @@
 * (Console-Chrome)> `$('tr').append('')` powoduje zwrócenie całego wiersza na konsolę, nic nie dodaje
 * (Console-Chrome)> `$('tr').append('<td>123</td>')` dodaję kolejny element tabeli w wierszu, na ekranie przeglądarki pojawia się abc 123
 * (Console-Chrome)> `$('td').append(' X')` powoduje dodanie do każdego elementu spacji i dużej litery X, a na ekranie przeglądarki widać abc X 123 X, co potocznie nazywa się wg [1] konkatenacją (= łac. concatenatio) - łączenie ze sobą różnych tekstów. Obiekt ten jest na przeglądarce Chrome kolekcją, czyli "abc" " X"  i "123" " X", a łączy się dopiero po zapisaniu do pliku html.
-* cdn
+* cdn ...
 
 [home](home)
