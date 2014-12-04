@@ -54,6 +54,18 @@ rodzeństwem.
   `$('tbody').append('<tr><td>I</td><td>J</td><td>K</td><td>L</td></tr>')` tworzymy tabelę 4 x 
 3 wiersze
 * $('td') zwraca wszystkie elementy, liczone kolejno od zera, $('td').eq(4) zwraca E czwarty element, $('td').eq(4).next() zwraca F piaty, a $('td').eq(5).prev(0) E czwarty, next i prev działają tylko na elementy w danym wierszu, nie przenoszą się miedzy wierszami
-* ZDARZENIA cdn
+* ZDARZENIA $('td').on('click',function(){$(this).css({backgroundColor: "#f88"}) }); po kliknięciu zmienia się kolor tła danego elementu na czerwony
+* > $('td').eq(0).attr('id','a') nadanie elementowi A atrybutu a (dostęp przez #a, hashtag a) $('td').eq(0).attr('id','bb') zmiana atrybutu z a na bb
+* > $('#a') zwraca element A
+* > $('td').eq(2).attr('width','300') zmienia szerokość kolumny 3, całej kolumny
+* .attr('data-coś_dowolnego','20') <- w html5 zmiany
+* > $('td').on('click',function(){$(this).closest('tr').css({backgroundColor: "#88f"})}) najbliższy w górę
+* > $('td').on('click',function(){$(this).parent().css({backgroundColor: "#8f8"})}) rodzic
+* w jQuery są te same tagi co w CSS
+* $(document).ready(function(){ ... }); oczekiwanie na wgranie strony, lub w wersji skróconej: $(function(){ ... });
+* plik styl.css: @CHARSET "UFT-8"; .tab{background-color: #f80;} #b{background-color: #f8f;} dla atrybutów przez klasę lub przez id
+* console.log('tekst'); wypisanie tekstu na konsolę przez stronę
+* $('.tab') szukanie po klasie tab
+* $('.tab').prev().addclass - dodanie klasy, odejmowanie: $('.tab:first').removeclass('tab')
 
 [home](home)
