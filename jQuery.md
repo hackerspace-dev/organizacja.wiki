@@ -66,6 +66,6 @@ rodzeństwem.
 * plik styl.css: `@CHARSET "UFT-8"; .tab{background-color: #f80;} #b{background-color: #f8f;}` dla atrybutów przez klasę lub przez id
 * console.log('tekst'); wypisanie tekstu na konsolę przez stronę
 * `$('.tab')` szukanie po klasie tab
-* `$('.tab').prev().addclass` - dodanie klasy, odejmowanie: $('.tab:first').removeclass('tab')
+* `$('.tab').prev().addclass` - dodanie klasy, odejmowanie: `$('.tab:first').removeclass('tab')`
 
 [home](home)
