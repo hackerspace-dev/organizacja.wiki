@@ -36,12 +36,12 @@
 * (Console-Chrome)> `$('tr').append('')` powoduje zwrócenie całego wiersza na konsolę, nic nie dodaje
 * (Console-Chrome)> `$('tr').append('<td>123</td>')` dodaję kolejny element tabeli w wierszu, na ekranie przeglądarki pojawia się abc 123
 * (Console-Chrome)> `$('td').append(' X')` powoduje dodanie do każdego elementu spacji i dużej litery X, a na ekranie przeglądarki widać abc X 123 X, co potocznie nazywa się wg [1] konkatenacją (= łac. concatenatio) - łączenie ze sobą różnych tekstów. Obiekt ten jest na przeglądarce Chrome kolekcją, czyli "abc" " X"  i "123" " X", a łączy się dopiero po zapisaniu do pliku html.
-* (Console-Chrome)> $('td').css({backgroundColor: "#f88"}) zmienia kolor pod danymi tabeli na czerwony. W html dodawany jest atrybut w tagach danych tabeli: style="background-color: rgb(255, 136, 136);"
+* (Console-Chrome)> `$('td').css({backgroundColor: "#f88"})` zmienia kolor pod danymi tabeli na czerwony. W html dodawany jest atrybut w tagach danych tabeli: style="background-color: rgb(255, 136, 136);"
 * na konsoli chrome wciskając strzałkę do góry przechodzimy do komendy wcześniej napisanej, i kolejnych wstecz. Strzałką do dołu nawigujem w drugą stronę. To zaoszczędza czas potrzebny na wpisywanie całej linii od nowa
-* (Console-Chrome)> $('table').css({backgroundColor: "#f88"}) pojawia się taki sam atrybut jak w td teraz w table, cała tabela jest wyświetlana w kolorze czerwonym
-* (Console-Chrome)> $('td').css({backgroundColor: "#8f8"}) zmieniamy kolor wyświetlania podkładu danych tabeli na zielony, zgodnie z rgb (red, green, blue), analogicznie może być to zrobione dla całej tabeli, zmieniają się wtedy tylko dane koloru w odpowiednim atrybucie
-* (Console-Chrome)> $('td').css({backgroundColor:"#88f"}).fadeOut(300).delay(1000).fadeIn(300).css({backgroundColor: "#8f8"}) animowne zmiany przy użyciu delay - poczekaj o 1 sekundę, fadeout - wygaszaj przez 0,3s i fadein - wyświetlaj przez 0,3s
-* (Console-Chrome)> $("td:first").css({backgroundColor: "#f88"}) zmień pierwszy element, podobnie ostatni: $("td:last").css({backgroundColor: "#f88"})
+* (Console-Chrome)> `$('table').css({backgroundColor: "#f88"})` pojawia się taki sam atrybut jak w td teraz w table, cała tabela jest wyświetlana w kolorze czerwonym
+* (Console-Chrome)> `$('td').css({backgroundColor: "#8f8"})` zmieniamy kolor wyświetlania podkładu danych tabeli na zielony, zgodnie z rgb (red, green, blue), analogicznie może być to zrobione dla całej tabeli, zmieniają się wtedy tylko dane koloru w odpowiednim atrybucie
+* (Console-Chrome)> `$('td').css({backgroundColor:"#88f"}).fadeOut(300).delay(1000).fadeIn(300).css({backgroundColor: "#8f8"})` animowne zmiany przy użyciu delay - poczekaj o 1 sekundę, fadeout - wygaszaj przez 0,3s i fadein - wyświetlaj przez 0,3s
+* (Console-Chrome)> `$("td:first").css({backgroundColor: "#f88"})` zmień pierwszy element, podobnie ostatni: `$("td:last").css({backgroundColor: "#f88"})`
 * sideDown(), slideUp(), SlideToggle() odsłaniają i zasłaniaja elementy
 * show(), hide(), toggle() pokazują i ukrywają elementy
 * (Console-Chrome)> $('table').html() zwraca całe tbody tabeli
@@ -53,19 +53,19 @@ rodzeństwem.
   `$('tbody').append('<tr><td>E</td><td>F</td><td>G</td><td>H</td></tr>')`
   `$('tbody').append('<tr><td>I</td><td>J</td><td>K</td><td>L</td></tr>')` tworzymy tabelę 4 x 
 3 wiersze
-* $('td') zwraca wszystkie elementy, liczone kolejno od zera, $('td').eq(4) zwraca E czwarty element, $('td').eq(4).next() zwraca F piaty, a $('td').eq(5).prev(0) E czwarty, next i prev działają tylko na elementy w danym wierszu, nie przenoszą się miedzy wierszami
-* ZDARZENIA $('td').on('click',function(){$(this).css({backgroundColor: "#f88"}) }); po kliknięciu zmienia się kolor tła danego elementu na czerwony
-* > $('td').eq(0).attr('id','a') nadanie elementowi A atrybutu a (dostęp przez #a, hashtag a) $('td').eq(0).attr('id','bb') zmiana atrybutu z a na bb
-* > $('#a') zwraca element A
-* > $('td').eq(2).attr('width','300') zmienia szerokość kolumny 3, całej kolumny
-* .attr('data-coś_dowolnego','20') <- w html5 zmiany
-* > $('td').on('click',function(){$(this).closest('tr').css({backgroundColor: "#88f"})}) najbliższy w górę
-* > $('td').on('click',function(){$(this).parent().css({backgroundColor: "#8f8"})}) rodzic
+* $('td') zwraca wszystkie elementy, liczone kolejno od zera, $('td').eq(4) zwraca E czwarty element, `$('td').eq(4).next()` zwraca F piaty, a `$('td').eq(5).prev(0)` E czwarty, next i prev działają tylko na elementy w danym wierszu, nie przenoszą się miedzy wierszami
+* ZDARZENIA `$('td').on('click',function(){$(this).css({backgroundColor: "#f88"}) });` po kliknięciu zmienia się kolor tła danego elementu na czerwony
+* > `$('td').eq(0).attr('id','a')` nadanie elementowi A atrybutu a (dostęp przez #a, hashtag a) `$('td').eq(0).attr('id','bb')` zmiana atrybutu z a na bb
+* > `$('#a')` zwraca element A
+* > `$('td').eq(2).attr('width','300')` zmienia szerokość kolumny 3, całej kolumny
+* `.attr('data-coś_dowolnego','20')` <- w html5 zmiany
+* > `$('td').on('click',function(){$(this).closest('tr').css({backgroundColor: "#88f"})})` najbliższy w górę
+* > `$('td').on('click',function(){$(this).parent().css({backgroundColor: "#8f8"})})` rodzic
 * w jQuery są te same tagi co w CSS
-* $(document).ready(function(){ ... }); oczekiwanie na wgranie strony, lub w wersji skróconej: $(function(){ ... });
-* plik styl.css: @CHARSET "UFT-8"; .tab{background-color: #f80;} #b{background-color: #f8f;} dla atrybutów przez klasę lub przez id
+* `$(document).ready(function(){ ... });` oczekiwanie na wgranie strony, lub w wersji skróconej: $(function(){ ... });
+* plik styl.css: `@CHARSET "UFT-8"; .tab{background-color: #f80;} #b{background-color: #f8f;}` dla atrybutów przez klasę lub przez id
 * console.log('tekst'); wypisanie tekstu na konsolę przez stronę
-* $('.tab') szukanie po klasie tab
-* $('.tab').prev().addclass - dodanie klasy, odejmowanie: $('.tab:first').removeclass('tab')
+* `$('.tab')` szukanie po klasie tab
+* `$('.tab').prev().addclass` - dodanie klasy, odejmowanie: $('.tab:first').removeclass('tab')
 
 [home](home)
