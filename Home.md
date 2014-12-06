@@ -16,11 +16,11 @@ Informacje organizacyjne
 * [EJB 3.1](EJB 3.1)
 * [JPA + Hibarnate 4 + TomEE](JPA)
 * [PostgreSQL](PostgreSQL zrobione)
+* [jQuery](jQuery)
 
 ## Plan nauki i prac
 * [JSF + PrimeFaces](JSF + PrimeFaces)
 * Velocity
-* [jQuery](jQuery)
 * MySQL
 * Hibernate 4 ([TomEE+JPA](http://stackoverflow.com/questions/10852035/how-to-use-tomee-with-hibernate))
 * przykład: AJAX-CRUD
