@@ -12,7 +12,7 @@ Informacje organizacyjne
 
 ## Zadania wykonane
 1. [git, github](git, github)
-* [maven, appache - sprawy techniczne instalacji całości](maven)
+* [maven, (appache,... - sprawy techniczne instalacji całości)](maven)
 * [EJB 3.1](EJB 3.1)
 * [JPA + Hibarnate 4 + TomEE](JPA)
 * [PostgreSQL](PostgreSQL zrobione)
