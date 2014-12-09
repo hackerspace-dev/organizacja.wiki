@@ -7,7 +7,7 @@
 ### Instalowanie Apache tomEE (wg filmu instruktażowego)
 *  z a) servletem
 *  z b) EJB
-1 Ściągnięcie pliku: `apache-tomee-1.7.1-jaxrs.zip` z http://tomee.apache.org/
+1. 1. Ściągnięcie pliku: `apache-tomee-1.7.1-jaxrs.zip` z http://tomee.apache.org/
 2. Rozpakowanie go do katalogu (np. programem `7-zip`)
 3. Możliwe jest uruchamianie serwera z katalogu /bin przez `startup.bat` i zamykanie przez `shutdown.bat` bez 
 eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja o apache
