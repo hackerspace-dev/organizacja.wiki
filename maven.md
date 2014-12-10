@@ -16,13 +16,13 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 6. 6. File > New > [Web] Dynamic Web Project > nazwa > New Runtime > Apache Tomcat v7.0 > next > Browse (directory) [to gdzie jest katalog apache] > Open > Finish > Finish
 7. 7. (Java Resources)[src] > New > Servlet > nazwa_pakietu > nazwa->HelloServlet > Finish
 8. 8. Edycja automatycznie wygenerowanego servletu: do doGet dodanie:
-`response.setContentType("txt/html");`
-`final java.io.Writer writer = response.getWriter();`
-`writer.append("<html>");`
-`writer.append("<body>");`
-`writer.append("<h1>Hello Servlet!</h1>");`
-`writer.append("</body>");`
-`writer.append("</html>");`
+    `response.setContentType("text/html");`
+    `final java.io.Writer writer = response.getWriter();`
+    `writer.append("<html>");`
+    `writer.append("<body>");`
+    `writer.append("<h1>Hello Servlet!</h1>");`
+    `writer.append("</body>");`
+    `writer.append("</html>");`
 9. 9. (HelloServlet.java) > Run As > Run on Server > [x] Always use the server when running this project > Finish
 10. 10. Strona localhost:8080/nazwa_projektu/HelloServlet wyświetli: Hello Servlet!
 
