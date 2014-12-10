@@ -25,7 +25,18 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
     - `writer.append("</html>");`
 9. 9. (HelloServlet.java) > Run As > Run on Server > [x] Always use the server when running this project > Finish
 10. 10. Strona localhost:8080/nazwa_projektu/HelloServlet wyświetli: Hello Servlet!
-
+11. 11. (Java Resources)[src] > New > Other > [EJB] Session Bean (EJB 3.x) > Next
+    class_name>HelloBean > Finish
+12. 12. Edycja pliku HelloBean.java, w klasie HelloBean wpisanie:
+    - public String from(){
+    - return "EJB";
+    - }
+13. 13. Edycja HelloServlet.java, dodanie w klasie HelloServlet:
+    - @javax.ejb.EJB
+    - private HelloBean bean;
+    dodanie w doGet:
+    - writer.append("<h1>Hello "+bean.from()+"!</h1>");
+14. 14. Wyświetla się: Hello Servlet! Hello EJB
 
 
 ### literatura papierowa
