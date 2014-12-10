@@ -28,14 +28,14 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 11. 11. (Java Resources)[src] > New > Other > [EJB] Session Bean (EJB 3.x) > Next
     class_name>HelloBean > Finish
 12. 12. Edycja pliku HelloBean.java, w klasie HelloBean wpisanie:
-    - public String from(){
-    - return "EJB";
-    - }
+    - `public String from(){`
+    - `return "EJB";`
+    - `}`
 13. 13. Edycja HelloServlet.java, dodanie w klasie HelloServlet:
-    - @javax.ejb.EJB
-    - private HelloBean bean;
+    - `@javax.ejb.EJB`
+    - `private HelloBean bean;`
     dodanie w doGet:
-    - writer.append("<h1>Hello "+bean.from()+"!</h1>");
+    - `writer.append("<h1>Hello "+bean.from()+"!</h1>");`
 14. 14. Wyświetla się: Hello Servlet! Hello EJB
 
 
