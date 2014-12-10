@@ -41,9 +41,9 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 
 ## Commity master
 1. 2014.11.08 EJB 3.1 plik zip  8304 bajtów
- * 2014.11.15 SQL/JPA plik zip 11037 bajtów
- * 2014.11.29 jQuery, DOM, Ajax, Rest plik zip 46359 bajtów
- * 2014.12.06 DAO plik 48374 bajtów
+* 2014.11.15 SQL/JPA plik zip 11037 bajtów
+* 2014.11.29 jQuery, DOM, Ajax, Rest plik zip 46359 bajtów
+* 2014.12.06 DAO plik 48374 bajtów
 
 
 ### literatura papierowa
