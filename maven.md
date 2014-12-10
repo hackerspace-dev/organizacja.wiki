@@ -4,7 +4,7 @@
 ## Apache
 * Uwolnienie portu 8080 (->JanMat) jest możliwe przez usunięcie softu `Apache/PHP2.4.10-5.5.17` z poziomu windows, usuń dodaj programy, z panelu sterowania
 
-### Instalowanie Apache tomEE (wg filmu instruktażowego)
+### Instalowanie Apache tomEE (wg filmu instruktażowego: https://www.youtube.com/watch?v=Lr8pxEACVRI )
 *  z a) servletem
 *  z b) EJB
 1. 1. Ściągnięcie pliku: `apache-tomee-1.7.1-jaxrs.zip` z http://tomee.apache.org/
