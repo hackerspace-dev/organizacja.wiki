@@ -16,7 +16,9 @@ _%USER%\.m2\repository\org\hibernate\javax\persistence\hibernate-jpa-2.1-api\1.0
 
 Plik ten znajdzie się tam **po zaktualizowaniu** projektu (Git) i 
 
-aktualizacji zależności maven'a, przez _Eclipse(menu podręczne projektu)->Maven->Update Project..._
+aktualizacji zależności maven'a, przez 
+
+_Eclipse(menu podręczne projektu)->Maven->Update Project..._
 
 
 [home](home)
