@@ -22,7 +22,7 @@ Informacje organizacyjne
 * [JSF + PrimeFaces](JSF + PrimeFaces)
 * Velocity
 * MySQL
-* Hibernate 4 ([TomEE+JPA](http://stackoverflow.com/questions/10852035/how-to-use-tomee-with-hibernate))
+* [Hibernate 4](hibernate-jpa) ([TomEE+JPA](http://stackoverflow.com/questions/10852035/how-to-use-tomee-with-hibernate))
 * przykład: AJAX-CRUD
 * HTML5 / CSS3
 * WebSocket
