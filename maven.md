@@ -49,6 +49,9 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 ### literatura papierowa
 * [1] Apache Receptury, Rich Boven, Ken Coar, helion, wydanie II, 2009
 * [2] Apache 2. Leksykon kieszonkowy, Andrew Ford, helion 2010
+* [3] Java. Przewodnik dla początkujących, Herbert Schildt, helion 2012
+* [4] J2EE. Podstawy programowania aplikacji korporacyjnych, Alan Monnox, helion 2006
+
 
 
 [home](home)
