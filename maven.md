@@ -37,6 +37,18 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
     dodanie w doGet:
     - `writer.append("<h1>Hello "+bean.from()+"!</h1>");`
 14. 14. Wyświetla się: Hello Servlet! Hello EJB
+15. 15. [WEB-INF] > New > File > beans.xml > Finish <= pusty plik
+16. 16. (Java Resources)[src] > New > Class > HelloPojo > Finish
+17. 17. Edycja pliku HelloPojo.java, w klasie HelloPojo wpisanie:
+    - `public String from(){`
+    - `return "CDI";`
+    - `}`
+18. 18. Edycja HelloServlet.java, dodanie w klasie HelloServlet:
+    - `@javax.inject.INJECT`
+    - `private HelloPojo pojo;`
+    dodanie w doGet:
+    - `writer.append("<h1>Hello "+pojo.from()+"!</h1>");`
+19. 19. Wyświetla się: Hello Servlet! Hello EJB! Hello CDI!
 
 
 ## Commity master
