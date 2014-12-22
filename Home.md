@@ -17,6 +17,7 @@ Informacje organizacyjne
 * [JPA + Hibarnate 4 + TomEE](JPA)
 * [PostgreSQL](PostgreSQL zrobione)
 * [jQuery](jQuery)
+* Powtórzenie: [github, tomee, rynek pracy IT]
 
 ## Plan nauki i prac
 * [JSF + PrimeFaces](JSF + PrimeFaces)
