@@ -57,6 +57,7 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 * 2014.11.29 jQuery, DOM, Ajax, Rest plik zip 46359 bajtów
 * 2014.12.06 DAO plik 48374 bajtów
 
+![commit1](http://www.animos.pl/portal/hs1.jpg)
 
 ### literatura papierowa
 * [1] Apache Receptury, Rich Boven, Ken Coar, helion, wydanie II, 2009
