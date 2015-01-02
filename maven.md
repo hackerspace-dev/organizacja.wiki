@@ -57,8 +57,10 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 * 2014.11.29 jQuery, DOM, Ajax, Rest plik zip 46359 bajtów
 * 2014.12.06 DAO plik 48374 bajtów
 
+## pierwszy komit
 ![commit1](http://www.animos.pl/portal/hs1.jpg)
 
+## ostatni komit
 ![commit7](http://www.animos.pl/portal/hs7.jpg)
 
 ### literatura papierowa
