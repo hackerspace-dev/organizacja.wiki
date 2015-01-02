@@ -5,6 +5,9 @@ Informacje organizacyjne
 ## Plan regularnych spotkań
 * sobota, g.9:00. Siedziba warszawskiego Hackerspace.
 
+## Planowane przyszłe spotkania
+* 2015-01-03 (WT)
+
 ##zasady:
 * samokształcenie i przekazywanie zdobytej wiedzy
 * nie commit'ujemy do nie swoich branch'y bez zgody właściciela
