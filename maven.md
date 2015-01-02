@@ -59,6 +59,8 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 
 ![commit1](http://www.animos.pl/portal/hs1.jpg)
 
+![commit7](http://www.animos.pl/portal/hs7.jpg)
+
 ### literatura papierowa
 * [1] Apache Receptury, Rich Boven, Ken Coar, helion, wydanie II, 2009
 * [2] Apache 2. Leksykon kieszonkowy, Andrew Ford, helion 2010
