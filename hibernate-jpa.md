@@ -23,7 +23,7 @@ _Eclipse(menu podręczne projektu)->Maven->Update Project..._
 
 ***
 
-# Konfiguracja Hibernate pod JPA (2015.01.03)
+## Konfiguracja Hibernate pod JPA (2015.01.03)
 * dodanie pliku import.sql: jest to skrypt natywny MySQL'a, który wywołuwany jest tylko, gdy Hibernete dostanie polecenie zbudowania schematu bazy danych:
 `<property name="hibernate.hbm2ddl.auto" value="create"/>`
 Polecenie to powoduje usunięcie danych z bazy. Aby przywrócić dane do testów przydaje się plik import.sql. 
