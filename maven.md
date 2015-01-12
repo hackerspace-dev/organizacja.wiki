@@ -60,7 +60,7 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 ## pierwszy komit
 ![commit1](http://www.animos.pl/portal/hs1.jpg)
 
-## ostatni komit
+## kolejny komit
 ![commit7](http://www.animos.pl/portal/hs7.jpg)
 
 ### literatura papierowa
@@ -68,7 +68,8 @@ eclipse, na stronie (przy uruchomionym serwerze)`localhost:8080` jest informacja
 * [2] Apache 2. Leksykon kieszonkowy, Andrew Ford, helion 2010
 * [3] Java. Przewodnik dla początkujących, Herbert Schildt, helion 2012
 * [4] J2EE. Podstawy programowania aplikacji korporacyjnych, Alan Monnox, helion 2006
-
-
+* [5] J2EE. Vademecum profesjonalisty, Stephanie Bodoff ..., helion 2005
+* [6] Java EE6. Programowanie aplikacji www, Krzysztof Rychlicki-Kicior, helion 2010
+* [7] Java EE6. Leksykon kieszonkowy, Arun Gupta, helion 2013
 
 [home](home)
