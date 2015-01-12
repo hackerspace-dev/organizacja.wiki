@@ -21,6 +21,7 @@ Informacje organizacyjne
 * [PostgreSQL](PostgreSQL zrobione)
 * [jQuery](jQuery)
 * Powtórzenie: [rynek pracy IT, github, tomee](powtórzenie, 20 grudnia 2014)
+* [Logger Log4j](Log4j)
 
 ## Plan nauki i prac
 * [JSF + PrimeFaces](JSF + PrimeFaces)
