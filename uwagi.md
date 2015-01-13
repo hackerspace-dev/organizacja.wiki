@@ -3,7 +3,7 @@
 * "Hacker" to programista z najwyższej półki (podobnie geek) wg książki "Hackerzy i malarze. Wielkie idee ery komputerów" Paul Graham, co rożni się od potocznego znaczenia tego słowa
 * nHibernate (była o tym mowa w hackerspace) to Hibernate dla platformy .NET (MicroSoft) - wg opisu z książki Barbary Gocłowskiej
 * [it-ebooks.info](http://it-ebooks.info) <- książki
-* RM (animos3d)- książki wybieram z http://alpha.bn.org.pl/ głównie po roku wydania, ale skoro to tak szybko się dezaktualizuje, to właśnie nasze zajęcia mają tym większy sens, aby zdobyć aktualną wiedzę. Warto je zostawić z adnotacją nieaktualne, aby powtórnie ich nie wybierać. Przerabianie książki około 500 stron może trwać parę miesięcy - w sumie straconych na coś już historycznego. Tak na marginesie to poziom tych publikacji jest jeszcze trochę za wysoki, jak na moją wiedzę - korzystam z nich trochę na zasadzie kartkowania i wybierania fragmentów, aby zrozumieć trochę lepiej dany temat. Jeśli ktoś z grupy ma inne źródła wiedzy może się tym na wiki podzieli. A ze względu na częsty brak frekwencji na sobotnich zajęciach to może warto pisać konspekty (skróty) co i jak robimy? co o tym myślicie? ja i tak ucząc się coś notuję - można to wrzucać na Wiki. skanów książek i artykułów niestety nie można wrzucać ze względu na prawa autorskie tak jak to proponował JanMat na ostatnich zajęciach.
+* książki z biblioteki narodowej [http://alpha.bn.org.pl/] (http://alpha.bn.org.pl/)
 
 
 
