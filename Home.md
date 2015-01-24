@@ -22,6 +22,7 @@ Informacje organizacyjne
 * [jQuery](jQuery)
 * Powtórzenie: [rynek pracy IT, github, tomee](powtórzenie, 20 grudnia 2014)
 * [Logger Log4j](Log4j)
+* Przypomnienie uruchamiania bazy MySQL + Java EE + Tomee efekt KatalogKsiazek na profilu Robo34 adres to https://github.com/Robo34/KatalogKsiazek
 
 ## Plan nauki i prac
 * [JSF + PrimeFaces](JSF + PrimeFaces)
