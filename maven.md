@@ -1,5 +1,6 @@
 ## Maven
-
+* Configure > Convert to Maven Project
+* gdy nie ma pliku pom.xml to będzie on stworzony automatycznie
 
 ## Apache
 * Uwolnienie portu 8080 (->JanMat) jest możliwe przez usunięcie softu `Apache/PHP2.4.10-5.5.17` z poziomu windows, usuń dodaj programy, z panelu sterowania
