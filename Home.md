@@ -31,9 +31,9 @@ Informacje organizacyjne
 * [Hibernate 4](hibernate-jpa) ([TomEE+JPA](http://stackoverflow.com/questions/10852035/how-to-use-tomee-with-hibernate))
 * przykład: AJAX-CRUD
 * HTML5 / CSS3
-* WebSocket
+* [WebSocket]
 * przykład: prosta gra na canvas
-* EJB Security
+* [EJB Security]
 * przykład: aplikacja wiki 
 * przykład: aplikacja web: moduł admin
 * [SOAP] (JAX-WS)
