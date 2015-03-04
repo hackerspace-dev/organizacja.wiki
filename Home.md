@@ -6,7 +6,7 @@ Informacje organizacyjne
 * sobota, g.9:00. Siedziba warszawskiego Hackerspace.
 
 ## Planowane przyszłe spotkania
-* 2015-03-07 (WT)
+* 2015-03-14 (WT)
 
 ##zasady:
 * samokształcenie i przekazywanie zdobytej wiedzy
