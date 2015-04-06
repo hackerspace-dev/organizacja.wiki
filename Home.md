@@ -37,8 +37,8 @@ Informacje organizacyjne
 * [EJB Security](EJB SEcurity)
 * przykład: aplikacja wiki 
 * przykład: aplikacja web: moduł admin
-* [SOAP] (JAX-WS)
-* [REST] (EJB, JSON)
+* [SOAP] (JAX-WS) (JAX-WS)
+* [REST] (EJB, JSON) (EJB, JSON)
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
 
