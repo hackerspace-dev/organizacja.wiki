@@ -38,7 +38,7 @@ Informacje organizacyjne
 * przykład: aplikacja wiki 
 * przykład: aplikacja web: moduł admin
 * [SOAP] (JAX-WS)
-* REST
+* [REST] (EJB, JSON)
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
 
