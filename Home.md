@@ -7,7 +7,7 @@ Informacje organizacyjne
 * nowa siedziba - wejście od Karolkowej przez bramę drugą gdzie siedzi dozorca (pierwsza jest zamknięta) [ licząc od strony metra] lub trochę wcześniej przez furtkę z napisem, żeby ją zamykać -> to na krawędzi budynku z graffiti. Idziemy dalej obok budynku z graffiti (mijamy go po prawej) po lewej mijając blaszany barak do budynku z zielonymi okiennicami. Już pewnie będzie otwarte wejście dolne po prawo od wejścia głównego. gdy jest zamknięte to głównym wejściem (po podeście) przez portiera (tam u niego są deponowane klucze) schodzimy niżej. od Karolkowej jest to 3 budynek - 1) graffiti, 2) blaszak i ten 3) z zielonymi okiennicami. Adres to Grzybowska 85c.
 
 ## Planowane przyszłe spotkania
-* 2015-04-11 (WT)
+* 2015-04-18 (WT)
 
 ##zasady:
 * samokształcenie i przekazywanie zdobytej wiedzy
@@ -37,8 +37,9 @@ Informacje organizacyjne
 * [EJB Security](EJB SEcurity)
 * przykład: aplikacja wiki 
 * przykład: aplikacja web: moduł admin
-* [SOAP] (JAX-WS) (JAX-WS)
-* [REST] (EJB, JSON) (EJB, JSON)
+* [SOAP_old](JAX-WS) [SOAP](SOAP) JAX-WS
+* [REST_old](EJB, JSON) [REST](REST) EJB, JSON, jQuery
+* [AngularJS](AngularJS) i REST
 * przykład: web-service: moduł admin
 * przykład: aplikacja desktopowa korzystająca z web-serwisu
 
