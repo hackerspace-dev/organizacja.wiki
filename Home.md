@@ -4,7 +4,6 @@ Informacje organizacyjne
 
 ## Plan regularnych spotkań
 * sobota, g.10:00 - 13:00. Siedziba warszawskiego Hackerspace.
-* nowa siedziba - wejście od Karolkowej przez bramę drugą gdzie siedzi dozorca (pierwsza jest zamknięta) [ licząc od strony metra] lub trochę wcześniej przez furtkę z napisem, żeby ją zamykać -> to na krawędzi budynku z graffiti. Idziemy dalej obok budynku z graffiti (mijamy go po prawej) po lewej mijając blaszany barak do budynku z zielonymi okiennicami. Już pewnie będzie otwarte wejście dolne po prawo od wejścia głównego. gdy jest zamknięte to głównym wejściem (po podeście) przez portiera (tam u niego są deponowane klucze) schodzimy niżej. od Karolkowej jest to 3 budynek - 1) graffiti, 2) blaszak i ten 3) z zielonymi okiennicami. Adres to Grzybowska 85c.
 
 ## Planowane przyszłe spotkania
 * 2015-05-09 (WT)
