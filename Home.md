@@ -3,7 +3,7 @@
 Informacje organizacyjne
 
 ## Plan regularnych spotkań
-* sobota, g.10:00 - 13:00. Siedziba warszawskiego Hackerspace.
+* sobota, g.10:00 - 13:00. Siedziba warszawskiego [Hackerspace](http://hackerspace.pl).
 
 ## Planowane przyszłe spotkania
 * 2015-05-09 (WT)
