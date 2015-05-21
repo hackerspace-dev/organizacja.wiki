@@ -7,7 +7,6 @@ Informacje organizacyjne
 
 ## Planowane przyszłe spotkania
 * 2015-05-09 (WT)
-* 2015-05-09 jest też piknik naukowy na stadionie narodowym RM ?
 
 ##zasady:
 * samokształcenie i przekazywanie zdobytej wiedzy
