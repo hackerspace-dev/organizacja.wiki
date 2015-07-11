@@ -7,7 +7,7 @@ Informacje organizacyjne
 
 ## Planowane przyszłe spotkania
 * 2015-07-11 (WT)
-* jest w HS, ale chyba nikogo nie będzie 2015-07-11 (RM)
+* jestm w HS, ale chyba nikogo nie będzie 2015-07-11 (RM)
 
 ##zasady:
 * samokształcenie i przekazywanie zdobytej wiedzy
